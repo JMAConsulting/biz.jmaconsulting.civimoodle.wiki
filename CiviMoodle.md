@@ -1,6 +1,6 @@
 # Overview
 
-CiviMoodle extension offers CiviCRM/Moodle integration. After installation, you can link CiviCRM events to one or more Moodle courses, and later you can facilitate moodle course enrolment via event registration. During the enrolment process, a moodle user account is automatically created (or updated if the participant already got moodle credentials stored in Civi) based on the participant contact information and Drupal username. 
+CiviMoodle extension integrates CiviCRM and the Moodle online learning system. Users register and pay for courses in CiviCRM, and the registrations are pushed to Moodle for course enrolment. During the enrolment process, a moodle user account is automatically created (or updated) based on the participant's contact information and Drupal username. 
 
 # Installation 
 
@@ -20,7 +20,10 @@ CiviMoodle extension offers CiviCRM/Moodle integration. After installation, you 
 1. Moodle Webtoken - This is the webtoken from above.
 2. Moodle domain - This is the URL of your Moodle site.
 
+
+
 # Link an Event to Moodle Courses
+After installation, you can link CiviCRM events to one or more Moodle courses, and later you can facilitate moodle course enrolment via event registration. The steps are as follows:
 * Create a new CiviCRM Event, or edit an existing event.
 * On the “New Event” page is a new section “Available Courses”.  Select one or more courses to which CiviCRM event participants should be enrolled.
 * Save the event.
@@ -40,3 +43,5 @@ Below are screenshots showing Moodle before and after a CiviCRM course registrat
 
 ### After event registration, user ‘Monish Deb’ is enrolled in course “M1 - Introduction”.
 ![](https://user-images.githubusercontent.com/3735621/95456106-72bd1d80-098c-11eb-958b-0c55c0a0a9c2.png)
+
+
