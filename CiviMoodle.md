@@ -11,28 +11,28 @@ CiviMoodle extension integrates CiviCRM and the Moodle online learning system. U
 * Create a new user "civicrm" and assign it a password (Site Administration » Users » Accounts » Add a New User).
 * Grant the new user the “webservices” role (Site Administration » Users » Permissions » Assign System Roles).
 * Get a webtoken.  Visit:
- https://<your Moodle URL>/login/token.php?username=civicrm&password=<your moodle password>&service=civimoodle.  The “token” will be listed inside the quotation marks.
+ https://YourMoodleDomain.org/login/token.php?username=civicrm&password=PasswordOfCiviCRMUser>&service=civimoodle.  The “token” will be listed inside the quotation marks.
 
 
 ## Setup CiviCRM
 * Install the CiviCRM extension (biz.jmaconsulting.civimoodle)
 * Go to the CiviCRM Moodle Integration page (Administer menu » System Settings » CiviCRM Moodle Integration) page and provide the following information:
 1. Moodle Webtoken - This is the webtoken from above.
-2. Moodle domain - This is the URL of your Moodle site.
+2. Moodle domain - This is the URL of your Moodle site, dg https://YourMoodleDomain.org.
 
 
 
 # Link an Event to Moodle Courses
-After installation, you can link CiviCRM events to one or more Moodle courses, and later you can facilitate moodle course enrolment via event registration. The steps are as follows:
+After installation, you can link CiviCRM events to one or more Moodle courses, and later you can facilitate Moodle course enrolment via event registration. The steps are as follows:
 * Create a new CiviCRM Event, or edit an existing event.
 * On the “New Event” page is a new section “Available Courses”.  Select one or more courses to which CiviCRM event participants should be enrolled.
 * Save the event.
 * If you want to enable online registration for an event with linked Moodle courses, you must be sure to collect a username and password on the registration screen.  On the event’s “Online Registration” tab, ensure that one of your “Include” profiles includes the “Username” and “Password” custom fields from the “Moodle Credentials” field set.
 
 # Enroll a Contact
-Adding a CiviCRM contact to an event will automatically add them to the associated Moodle courses, creating a Moodle contact at the same time if necessary.
+Registering a CiviCRM contact into an event will automatically add them to the associated Moodle courses, creating a Moodle contact at the same time if necessary.
 
-All CiviCRM contacts must have a Moodle username and password to be enrolled in courses.  On public-facing event registration pages, you can include the fields (see above).  For back-end registration, you can manually enter a username and password (see screenshot below).
+All CiviCRM contacts must have a Moodle username and password to be enrolled in courses.  On public-facing event registration pages, you can include the fields for the username and password (see above).  For back-end registration, you can manually enter a username and password (see screenshot below).
 ![](https://user-images.githubusercontent.com/3735621/95455643-d0049f00-098b-11eb-985d-5b40709bca9a.png)
  
 ## Examples
