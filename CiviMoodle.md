@@ -11,7 +11,7 @@ CiviMoodle extension integrates CiviCRM and the Moodle online learning system. U
 * Create a new user "civicrm" and assign it a password (Site Administration » Users » Accounts » Add a New User).
 * Grant the new user the “webservices” role (Site Administration » Users » Permissions » Assign System Roles).
 * Get a webtoken.  Visit:
- https://YourMoodleDomain.org/login/token.php?username=civicrm&password=PasswordOfCiviCRMUser>&service=civimoodle.  The “token” will be listed inside the quotation marks.
+ https://YourMoodleDomain.org/login/token.php?username=civicrm&password=PasswordOfCiviCRMUser&service=civimoodle.  The “token” will be listed inside the quotation marks.
 
 
 ## Setup CiviCRM
