@@ -1,6 +1,6 @@
 # Overview
 
-CiviMoodle extension integrates CiviCRM and the Moodle online learning system. Users register and pay for courses in CiviCRM, and the registrations are pushed to Moodle for course enrolment. During the enrolment process, a moodle user account is automatically created (or updated) based on the participant's contact information and Drupal username. The extension only works with Drupal and does not yet support WordPress and Joomla.
+CiviMoodle extension integrates CiviCRM and the Moodle online learning system. Users register and pay for courses in CiviCRM, and the registrations are pushed to Moodle for course enrolment. During the enrolment process, a moodle user account is automatically created (or updated) based on the participant's contact information and Drupal username. The extension only works with Drupal and would need a bit of work to support WordPress and Joomla - a pull request of code or funding would be welcome.
 
 # Installation 
 
